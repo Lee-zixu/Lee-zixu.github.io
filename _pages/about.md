@@ -2121,7 +2121,6 @@ const tagOrder = [
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
           <span class="student-tag first-author">CVPR’27 (under review)</span>
-          <span class="student-tag">AAAI’27 (under review)</span>
           <span class="student-tag first-author">TIP’26 (under review)</span>
           <span class="student-tag first-author">ACM MM’26</span>
         </div>
@@ -2138,7 +2137,7 @@ const tagOrder = [
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
           <span class="student-tag">CVPR’27 (under review)</span>
-          <span class="student-tag first-author">AAAI’27 (under review)</span>
+          <span class="student-tag first-author">AAAI’27</span>
         </div>
         <span class="student-label">🎖 Awards</span>
         <div class="student-tags">
@@ -2153,7 +2152,7 @@ const tagOrder = [
         </p>
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
-          <span class="student-tag first-author">AAAI’27 (under review)</span>
+          <span class="student-tag first-author">AAAI’27</span>
           <span class="student-tag first-author">TOIS’26 (under review)</span>
         </div>
         <span class="student-label">🎖 Awards</span>
@@ -2171,7 +2170,6 @@ const tagOrder = [
         </p>
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
-          <span class="student-tag first-author">AAAI’27 (under review)</span>
           <span class="student-tag">AAAI’26 ×2</span>
           <span class="student-tag">ToMM’26</span>
         </div>
@@ -2227,7 +2225,6 @@ const tagOrder = [
         <div class="student-tags">
           <span class="student-tag">CVPR’27 (under review)</span>
           <span class="student-tag first-author">ICLR’27 (under review)</span>
-          <span class="student-tag">AAAI’27 (under review)</span>
           <span class="student-tag first-author">ICMR’26 ×2</span>
           <span class="student-tag">AAAI’26</span>
         </div>
@@ -2248,6 +2245,7 @@ const tagOrder = [
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
           <span class="student-tag first-author">ICLR’27 (under review)</span>
+          <span class="student-tag">AAAI’27</span>
           <span class="student-tag">CVPR’26</span>
           <span class="student-tag">TOIS’26 (under review)</span>
         </div>
@@ -2295,9 +2293,9 @@ const tagOrder = [
         </p>
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
-          <span class="student-tag">TIP’26 (under review)</span>
           <span class="student-tag first-author">CVPR’26</span>
           <span class="student-tag">ACL’26</span>
+          <span class="student-tag">ACM MM’25</span>
           <span class="student-tag">AAAI’25</span>
         </div>
         <span class="student-label">🎖 Awards</span>
@@ -2322,7 +2320,6 @@ const tagOrder = [
         </p>
         <span class="student-label">📝 Publications</span>
         <div class="student-tags">
-          <span class="student-tag first-author">AAAI’27 (under review)</span>
           <span class="student-tag">AAAI’26 ×2</span>
           <span class="student-tag">ToMM’26</span>
         </div>
