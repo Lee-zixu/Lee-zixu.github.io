@@ -2172,6 +2172,7 @@ const tagOrder = [
         <div class="student-tags">
           <span class="student-tag">AAAI’26 ×2</span>
           <span class="student-tag">ToMM’26</span>
+          <span class="student-tag first-author">ICASSP’25</span>
         </div>
         <span class="student-label">🎖 Awards</span>
         <div class="student-tags">
@@ -2322,6 +2323,7 @@ const tagOrder = [
         <div class="student-tags">
           <span class="student-tag">AAAI’26 ×2</span>
           <span class="student-tag">ToMM’26</span>
+          <span class="student-tag first-author">ICASSP’25</span>
         </div>
         <span class="student-label">🎖 Awards</span>
         <div class="student-tags">
