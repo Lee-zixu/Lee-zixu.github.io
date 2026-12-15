@@ -1135,10 +1135,6 @@ Hi, I am Zixu Li (李子旭).
       <div class="news-text"><span class="i18n-en-inline">🎉🎉 I am honored to receive the <strong>Shandong University Academic Star Award (全校13人获奖)</strong>! Many thanks to my mentors and students for their help and support!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学学术之星奖 (全校13人获奖)</strong>！感谢老师和同学们的帮助和支持！</span></div>
     </div>
     <div class="news-card">
-      <div class="news-date">2026.12.14</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I am honored to receive the <strong>Shandong University Academic Star Award (全校13人获奖)</strong>!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学学术之星奖(全校13人获奖)</strong>！</span></div>
-    </div>
-    <div class="news-card">
       <div class="news-date">2026.11.19</div>
       <div class="news-text"><span class="i18n-en-inline">🎉🎉 I received the <strong>Shandong University President's Scholarship (山东大学学生最高奖)</strong>! Many thanks to my mentors and students for their help and support!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学校长奖学金(山东大学学生最高奖)</strong>！感谢老师和同学们的帮助和支持！</span></div>
     </div>
