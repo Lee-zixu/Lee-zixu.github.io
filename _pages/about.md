@@ -852,7 +852,7 @@ Hi, I am Zixu Li (李子旭).
   <div class="lang-panel active" data-lang-panel="en" role="tabpanel">
     <div class="research-intro">
       <p>Welcome to my homepage! I am currently a Ph.D. student in Artificial Intelligence at <a href="https://www.sdu.edu.cn">Shandong University</a>, and I am honored to be advised by Prof. <a href="https://liqiangnie.github.io/index.html">Liqiang Nie</a> and Prof. <a href="https://faculty.sdu.edu.cn/huyupeng1/zh_CN/index.htm">Yupeng Hu</a>. Prior to this, I received my Bachelor's degree in Data Science and Big Data Technology from <a href="https://www.sdu.edu.cn">Shandong University</a> in 2023. My research interests mainly focus on <strong>World Model, Agent, Reinforcement Learning, and Information Retrieval</strong>.</p>
-      <p>In my research, I systematically explore the main theme of <strong>Multimodal understanding, retrieval, and generation</strong>. As first author or Project Leader, I have published more than ten papers in CCF-A international conferences and journals, including <strong>CVPR, ACL, AAAI, ACM MM, IEEE TIP, and IEEE TKDE</strong>. I have also led team to won champion, runner-up, and third-place awards multiple times in Grand Challenges at top-tier conferences such as CVPR, ECCV, and SIGIR. Notable achievements include CVPR 2026 VidLLMs Reasoned-Aware CoVR Challenge 1st Place Award, CVPR 2026 EgoVis HD-EPIC Challenge 1st Place Award, CVPR 2026 EgoVis EPIC-KITCHENS Multi-Instance Retrieval Challenge 1st Place Award, and SIGIR 2026 eCommerce Data Challenge 1st Place Award. In addition, I have long served as a PC Member for <strong>CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, and ACL ARR</strong>, and as a reviewer for journals including <strong>IEEE TIP, IEEE TMM, and IEEE TIFS</strong>. In addition, I was once selected for <strong>China Association for Science and Technology Young Scientific and Technological Talents Cultivation Project Doctoral Program (中国科协青年科技人才培育工程博士生专项计划)</strong> and received the <strong>Shandong University President’s Scholarship (山东大学学生最高奖)</strong>.</p>
+      <p>In my research, I systematically explore the main theme of <strong>Multimodal understanding, retrieval, and generation</strong>. As first author or Project Leader, I have published more than ten papers in CCF-A international conferences and journals, including <strong>CVPR, ACL, AAAI, ACM MM, IEEE TIP, and IEEE TKDE</strong>. I have also led team to won champion, runner-up, and third-place awards multiple times in Grand Challenges at top-tier conferences such as CVPR, ECCV, and SIGIR. Notable achievements include CVPR 2026 VidLLMs Reasoned-Aware CoVR Challenge 1st Place Award, CVPR 2026 EgoVis HD-EPIC Challenge 1st Place Award, CVPR 2026 EgoVis EPIC-KITCHENS Multi-Instance Retrieval Challenge 1st Place Award, and SIGIR 2026 eCommerce Data Challenge 1st Place Award. In addition, I have long served as a PC Member for <strong>CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, and ACL ARR</strong>, and as a reviewer for journals including <strong>IEEE TIP, IEEE TMM, and IEEE TIFS</strong>. In addition, I was once selected for <strong>China Association for Science and Technology Young Scientific and Technological Talents Cultivation Project Doctoral Program (中国科协青年科技人才培育工程博士生专项计划)</strong> and received the <strong>Shandong University President’s Scholarship (山东大学学生最高奖)</strong> and <strong>Shandong University Academic Star Award (全校13人获奖)</strong>.</p>
         <!-- I have also won champion, runner-up, and third-place awards multiple times in top-tier conference challenges such as CVPR. -->
       <p>For industrial deployment, I served as the student leader of a Huawei collaboration project on general-purpose vector retrieval, where I led the design and optimization of the QSGNGT algorithm. Since 2023, this work has continuously <strong>ranked first worldwide</strong> on the official ANN-Benchmarks leaderboard, outperforming competing algorithms from Google, Microsoft, Meta, Yahoo, JD.com, Alibaba, and other companies. The algorithm has also been successfully deployed as the retrieval core of Huawei Cloud GaussDB's hundred-billion-scale vector database. For these technical breakthroughs, I received the <strong>Huawei Outstanding Technical Collaboration Award (Top 10 globally per year, selected from over 6,000 projects)</strong> and the <strong>Huawei Outstanding Student Award (Top 30 globally per year)</strong>.</p>
     </div>
@@ -901,7 +901,7 @@ Hi, I am Zixu Li (李子旭).
   <div class="lang-panel" data-lang-panel="zh" role="tabpanel">
     <div class="research-intro">
       <p>欢迎来到我的主页！我目前是山东大学人工智能专业的博士生，师从 Prof. <a href="https://liqiangnie.github.io/index.html">Liqiang Nie</a> and Prof. <a href="https://faculty.sdu.edu.cn/huyupeng1/zh_CN/index.htm">Yupeng Hu</a>。在此之前，我于2023年在山东大学获得数据科学与大数据技术专业学士学位。我的研究兴趣主要聚焦于<strong>世界模型、智能体、强化学习和信息检索</strong>。</p>
-      <p>在科研探索中，我紧密围绕“<strong>多模态理解、检索与生成</strong>”这一主线展开系统性研究，以第一作者/Project Leader身份在 <strong>CVPR、ACL、AAAI、ACM MM、IEEE TIP、IEEE TKDE</strong> 等CCF A类国际会议与期刊上发表论文10余篇，并多次带领团队获得CVPR、ECCV、SIGIR等顶会挑战赛的冠、亚、季军，如CVPR 2026 VidLLMs Reasoned-Aware CoVR Challenge 1st Place Award, CVPR 2026 EgoVis HD-EPIC Challenge 1st Place Award, CVPR 2026 EgoVis EPIC-KITCHENS Multi-Instance Retrieval Challenge 1st Place Award 和 SIGIR 2026 eCommerce Data Challenge 1st Place Award等。此外，我长期担任 <strong>CVPR、ECCV、ICLR、NeurIPS、AAAI、ACM MM、SIGIR、WWW、ACL ARR</strong> 等会议的PC Member和 <strong>IEEE TIP、IEEE TMM、IEEE TIFS</strong> 等期刊的审稿人。此外，我曾入选<strong>中国科协青年科技人才培育工程博士生专项计划</strong>并获评<strong>山东大学校长奖学金 (山东大学学生最高奖)</strong>。</p>
+      <p>在科研探索中，我紧密围绕“<strong>多模态理解、检索与生成</strong>”这一主线展开系统性研究，以第一作者/Project Leader身份在 <strong>CVPR、ACL、AAAI、ACM MM、IEEE TIP、IEEE TKDE</strong> 等CCF A类国际会议与期刊上发表论文10余篇，并多次带领团队获得CVPR、ECCV、SIGIR等顶会挑战赛的冠、亚、季军，如CVPR 2026 VidLLMs Reasoned-Aware CoVR Challenge 1st Place Award, CVPR 2026 EgoVis HD-EPIC Challenge 1st Place Award, CVPR 2026 EgoVis EPIC-KITCHENS Multi-Instance Retrieval Challenge 1st Place Award 和 SIGIR 2026 eCommerce Data Challenge 1st Place Award等。此外，我长期担任 <strong>CVPR、ECCV、ICLR、NeurIPS、AAAI、ACM MM、SIGIR、WWW、ACL ARR</strong> 等会议的PC Member和 <strong>IEEE TIP、IEEE TMM、IEEE TIFS</strong> 等期刊的审稿人。此外，我曾入选<strong>中国科协青年科技人才培育工程博士生专项计划</strong>并获评<strong>山东大学校长奖学金 (山东大学学生最高奖)</strong>, <strong>山东大学学术之星奖 (全校13人获奖)</strong>.</p>
       <p>在产业落地方面，我曾作为学生负责人参与华为通用向量检索合作项目，负责QSGNGT算法的设计与优化，该算法于2023年至今蝉联ANN-Benchmarks官方测评<strong>世界第一</strong>，算法性能超越谷歌、微软、Meta、雅虎、京东、阿里巴巴等企业的竞品算法。同时，该算法已作为检索核心成功应用于华为云GaussDB千亿级向量数据库。凭借上述技术突破，我荣获“<strong>华为优秀技术合作成果奖 (全球10项/年, 从6000余个项目中遴选产生)</strong>”与“<strong>华为优秀学生奖 (全球30人/年)</strong>”。</p>
     </div>
     <!-- <div class="research-map">
@@ -955,7 +955,7 @@ Hi, I am Zixu Li (李子旭).
   </div>
   <div class="i18n-zh">
     <p> 作为开放科学的坚定拥趸，我致力于将研究成果开源，以促进社区的交流与发展。</p>
-    <p><strong>💻 个人项目：</strong>我主要参与的项目均已全面开源，欢迎访问我们的项目主页，非常期待您的真实反馈（欢迎提出 Issue 或 PR）！</p>
+    <p><strong>💻 个人项目：</strong>我主要参与的项目均已全面开源，欢迎访问我们的项目主页，非常期待您的真实反馈(欢迎提出 Issue 或 PR)！</p>
     <p><strong>🏫 实验室组织：</strong>我隶属于智能媒体研究中心 (iLearn)，实验室的论文代码与相关项目也已悉数开源，欢迎访问 <a href="https://github.com/iLearn-Lab">iLearn Lab</a> 并提供宝贵意见。</p>
   </div>
 </div>
@@ -1131,8 +1131,12 @@ Hi, I am Zixu Li (李子旭).
   <div class="news-title"><span class="i18n-en-inline">News</span><span class="i18n-zh-inline">新闻动态</span></div>
   <div class="news-grid">
     <div class="news-card">
+      <div class="news-date">2026.12.14</div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I am honored to receive the <strong>Shandong University Academic Star Award (全校13人获奖)</strong>!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学学术之星奖(全校13人获奖)</strong>！</span></div>
+    </div>
+    <div class="news-card">
       <div class="news-date">2026.11.19</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I received the <strong>Shandong University President's Scholarship (山东大学学生最高奖)</strong>! Many thanks to my mentors and students for their help and support!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学校长奖学金（山东大学学生最高奖）</strong>！感谢老师和同学们的帮助和支持！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I received the <strong>Shandong University President's Scholarship (山东大学学生最高奖)</strong>! Many thanks to my mentors and students for their help and support!</span><span class="i18n-zh-inline">🎉🎉 我有幸获评<strong>山东大学校长奖学金(山东大学学生最高奖)</strong>！感谢老师和同学们的帮助和支持！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.10.21</div>
@@ -1140,7 +1144,7 @@ Hi, I am Zixu Li (李子旭).
     </div>
     <div class="news-card">
       <div class="news-date">2026.10.20</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 6 members of our team are honored to receive the National Scholarship (国家奖学金, covering PhD, master, and undergraduate levels). Congratulations to all the students!</span><span class="i18n-zh-inline">🎉🎉 团队6位同学获评国家奖学金（涵盖博士、硕士、本科阶段），恭喜各位同学！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 6 members of our team are honored to receive the National Scholarship (国家奖学金, covering PhD, master, and undergraduate levels). Congratulations to all the students!</span><span class="i18n-zh-inline">🎉🎉 团队6位同学获评国家奖学金(涵盖博士、硕士、本科阶段)，恭喜各位同学！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.09.20</div>
@@ -1152,11 +1156,11 @@ Hi, I am Zixu Li (李子旭).
     </div>
     <div class="news-card">
       <div class="news-date">2026.07.10</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (LightAIR), was accepted by <strong>ACM MM 2026</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文（LightAIR）被 <strong>ACM MM 2026</strong> 接收！祝贺所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (LightAIR), was accepted by <strong>ACM MM 2026</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文(LightAIR)被 <strong>ACM MM 2026</strong> 接收！祝贺所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.06.10</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I was honored to receive the Shandong University Graduate Academic Star Award (Practical Application Category, 18 people in the whole university).</span><span class="i18n-zh-inline">🎉🎉 我荣获山东大学研究生学术之星（实践应用类，全校18人）。</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I was honored to receive the Shandong University Graduate Academic Star Award (Practical Application Category, 18 people in the whole university).</span><span class="i18n-zh-inline">🎉🎉 我荣获山东大学研究生学术之星(实践应用类，全校18人)。</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.06.02</div>
@@ -1164,27 +1168,27 @@ Hi, I am Zixu Li (李子旭).
     </div>
     <div class="news-card">
       <div class="news-date">2026.05.14</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Thrilled to share that our team won <strong>1st places</strong>🏅✖️2, <strong>2nd places</strong>🥈✖️2, and <strong>3rd place</strong>🥉✖️1 across multiple Challenges (HD-EPIC, EPIC-KITCHENS, and EgoCross) at the EgoVis Workshop @ CVPR 2026! Congratulations to all members!</span><span class="i18n-zh-inline">🎉🎉 我们团队在 CVPR 2026 EgoVis Workshop 的多个挑战赛（HD-EPIC、EPIC-KITCHENS 和 EgoCross）中获得<strong>冠军</strong>🏅✖️2、<strong>亚军</strong>🥈✖️2 和<strong>季军</strong>🥉✖️1！祝贺所有成员！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Thrilled to share that our team won <strong>1st places</strong>🏅✖️2, <strong>2nd places</strong>🥈✖️2, and <strong>3rd place</strong>🥉✖️1 across multiple Challenges (HD-EPIC, EPIC-KITCHENS, and EgoCross) at the EgoVis Workshop @ CVPR 2026! Congratulations to all members!</span><span class="i18n-zh-inline">🎉🎉 我们团队在 CVPR 2026 EgoVis Workshop 的多个挑战赛(HD-EPIC、EPIC-KITCHENS 和 EgoCross)中获得<strong>冠军</strong>🏅✖️2、<strong>亚军</strong>🥈✖️2 和<strong>季军</strong>🥉✖️1！祝贺所有成员！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.04.30</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (COMBINER), was accepted by <strong>TIP 2026</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文（COMBINER）被 <strong>TIP 2026</strong> 接收！感谢所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (COMBINER), was accepted by <strong>TIP 2026</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文(COMBINER)被 <strong>TIP 2026</strong> 接收！感谢所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.04.07</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (TEMA), was accepted by <strong>ACL 2026 Main</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文（TEMA）被 <strong>ACL 2026 Main</strong> 接收！感谢所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (TEMA), was accepted by <strong>ACL 2026 Main</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文(TEMA)被 <strong>ACL 2026 Main</strong> 接收！感谢所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.03.17</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (STABLE), was accepted by <strong>TKDE 2026</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文（STABLE）被 <strong>TKDE 2026</strong> 接收！祝贺所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (STABLE), was accepted by <strong>TKDE 2026</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文(STABLE)被 <strong>TKDE 2026</strong> 接收！祝贺所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2026.02.21</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Two papers (ConeSep, Air-Know), were accepted by <strong>CVPR 2026</strong>! Thanks and Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 两篇论文（ConeSep、Air-Know）被 <strong>CVPR 2026</strong> 接收！感谢并祝贺所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Two papers (ConeSep, Air-Know), were accepted by <strong>CVPR 2026</strong>! Thanks and Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 两篇论文(ConeSep、Air-Know)被 <strong>CVPR 2026</strong> 接收！感谢并祝贺所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2025.11.08</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Three papers (ReTrack, INTENT, HABIT), were accepted by <strong>AAAI 2026</strong>! Thanks and Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 三篇论文（ReTrack、INTENT、HABIT）被 <strong>AAAI 2026</strong> 接收！感谢并祝贺所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Three papers (ReTrack, INTENT, HABIT), were accepted by <strong>AAAI 2026</strong>! Thanks and Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 三篇论文(ReTrack、INTENT、HABIT)被 <strong>AAAI 2026</strong> 接收！感谢并祝贺所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2025.10.18</div>
@@ -1192,15 +1196,15 @@ Hi, I am Zixu Li (李子旭).
     </div>
     <div class="news-card">
       <div class="news-date">2025.07.05</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Two papers (OFFSET, HUD), were accepted by <strong>ACM MM 2025</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 两篇论文（OFFSET、HUD）被 <strong>ACM MM 2025</strong> 接收！祝贺所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 Two papers (OFFSET, HUD), were accepted by <strong>ACM MM 2025</strong>! Congratulations to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 两篇论文(OFFSET、HUD)被 <strong>ACM MM 2025</strong> 接收！祝贺所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2024.12.10</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (ENCODER) was accepted by <strong>AAAI 2025</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文（ENCODER）被 <strong>AAAI 2025</strong> 接收！感谢所有合作者！</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 One paper (ENCODER) was accepted by <strong>AAAI 2025</strong>! Thanks to all co-authors!</span><span class="i18n-zh-inline">🎉🎉 一篇论文(ENCODER)被 <strong>AAAI 2025</strong> 接收！感谢所有合作者！</span></div>
     </div>
     <div class="news-card">
       <div class="news-date">2024.09.13</div>
-      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I was honored to receive the <strong>Huawei Outstanding Student Award (Top 30 globally per year)</strong>, as well as the <strong>Huawei Outstanding Technical Collaboration Award (Top 10 globally per year)</strong>.</span><span class="i18n-zh-inline">🎉🎉 我荣获<strong>华为优秀学生奖（全球每年 Top 30）</strong>以及<strong>华为优秀技术合作成果奖（全球每年 Top 10）</strong>。</span></div>
+      <div class="news-text"><span class="i18n-en-inline">🎉🎉 I was honored to receive the <strong>Huawei Outstanding Student Award (Top 30 globally per year)</strong>, as well as the <strong>Huawei Outstanding Technical Collaboration Award (Top 10 globally per year)</strong>.</span><span class="i18n-zh-inline">🎉🎉 我荣获<strong>华为优秀学生奖(全球每年 Top 30)</strong>以及<strong>华为优秀技术合作成果奖(全球每年 Top 10)</strong>。</span></div>
     </div>
   </div>
 </div>
@@ -1533,7 +1537,7 @@ Hi, I am Zixu Li (李子旭).
 </div>
 
 <p class="i18n-en">As the student lead, I proposed QSGNGT, a general-purpose vector retrieval algorithm. In the official ANN-Benchmarks evaluation, QSGNGT outperformed competing algorithms from leading technology companies including Google, Microsoft, and Meta, and has continuously ranked first worldwide since 2023. Currently, QSGNGT serves as the core retrieval engine for Huawei Cloud GaussDB’s hundred-billion-scale vector database, supporting its global release. For this technical breakthrough, I received the Huawei Outstanding Technical Collaboration Award, selected as one of only 10 projects worldwide each year from over 6,000 projects, and the Huawei Outstanding Student Award, granted to no more than 30 students worldwide each year.</p>
-<p class="i18n-zh">作为学生负责人，我提出了通用向量检索算法QSGNGT。该算法在ANN-Benchmarks官方评测中击败谷歌、微软、Meta等互联网头部企业的竞品算法，性能于2023年至今蝉联世界第一。目前，QSGNGT已作为核心检索引擎支撑华为云GaussDB千亿级向量数据库面向全球发布。凭借该技术突破，我荣获“华为优秀技术合作成果奖”（全球10项/年，从6000余个项目中遴选产生）与“华为优秀学生奖”（全球不超过30人/年）。</p>
+<p class="i18n-zh">作为学生负责人，我提出了通用向量检索算法QSGNGT。该算法在ANN-Benchmarks官方评测中击败谷歌、微软、Meta等互联网头部企业的竞品算法，性能于2023年至今蝉联世界第一。目前，QSGNGT已作为核心检索引擎支撑华为云GaussDB千亿级向量数据库面向全球发布。凭借该技术突破，我荣获“华为优秀技术合作成果奖”(全球10项/年，从6000余个项目中遴选产生)与“华为优秀学生奖”(全球不超过30人/年)。</p>
 
 <!-- <div class="huawei-highlights">
   <span><b>SOTA performance:</b> ranked <span class="highlight-red">1st in QPS</span> under fixed Recall on six million-scale ANN-Benchmarks datasets.</span>
@@ -1901,11 +1905,12 @@ const tagOrder = [
 
 <h1 id="honors-and-awards"><span class="i18n-en-inline">🎖 Honors and Awards</span><span class="i18n-zh-inline">🎖 荣誉奖励</span></h1>
 <ul class="i18n-en">
-  <li><em>2026.11</em> Shandong University President's Scholarship<strong>（山东大学学生最高奖）</strong></li>
+  <li><em>2026.12</em> Academic Star Award<strong> (only 13 recipients university-wide)</strong>, Shandong University.</li>
+  <li><em>2026.11</em> President's Scholarship<strong> (山东大学学生最高奖)</strong>, Shandong University.</li>
   <li><em>2026.10</em> China Association for Science and Technology Young Scientific and Technological Talents Cultivation Project Doctoral Program (中国科协青年科技人才培育工程博士生专项计划).</li>
   <li><em>2026.10</em> National Scholarship.</li>
-  <li><em>2026.06</em> Shandong University "Academic Star" Graduate Student Award for Outstanding Achievements (Practical Application Category, 18 people in the whole university).</li>
-  <li><em>2025.10</em> <strong>Grand Prize (特等奖)</strong> in the CICAS Smart Power Scenario Competition.</li>
+  <li><em>2026.06</em> Outstanding Achievements Award (Practical Application Category, <strong>only 18 recipients university-wide</strong>), Shandong University.</li>
+  <li><em>2025.10</em> <strong>Grand Prize (特等奖)</strong> in the CICAS Smart Power Scenario Competition, Chinese Association for Artificial Intelligence.</li>
   <li><em>2024.09</em> Huawei Outstanding Technical Collaboration Award <strong>(Top 10 globally per year)</strong>.</li>
   <li><em>2024.09</em> Huawei Outstanding Student Award <strong>(Top 30 globally per year)</strong>.</li>
   <li><em>2023.06</em> Outstanding Undergraduate Thesis <strong>(Ranked 1st out of 409 candidates)</strong>.</li>
@@ -1913,16 +1918,17 @@ const tagOrder = [
   <li><em>2023.06</em> Outstanding Graduates of Shandong University.</li>
 </ul>
 <ul class="i18n-zh">
-  <li><em>2026.11</em> 山东大学校长奖学金<strong>（山东大学学生最高奖）</strong></li>
-  <li><em>2026.10</em> 中国科协青年科技人才培育工程博士生专项计划</li>
-  <li><em>2026.10</em> 国家奖学金</li>
-  <li><em>2026.06</em> 山东大学研究生学术之星·优秀成果奖<strong>（实践应用类，全校18人）</strong></li>
-  <li><em>2025.10</em> CICAS 智能电力场景挑战赛<strong>特等奖</strong></li>
-  <li><em>2024.09</em> 华为优秀技术合作成果奖<strong>（全球每年 Top 10）</strong></li>
-  <li><em>2024.09</em> 华为优秀学生奖<strong>（全球每年 Top 30）</strong></li>
-  <li><em>2023.06</em> 山东大学优秀本科毕业论文<strong>（409名候选人中排名第1）</strong></li>
-  <li><em>2023.06</em> 山东省优秀毕业生</li>
-  <li><em>2023.06</em> 山东大学优秀毕业生</li>
+  <li><em>2026.12</em> 学术之星奖<strong> (全校13人获奖)</strong>, 山东大学.</li>
+  <li><em>2026.11</em> 校长奖<strong> (山东大学学生最高奖)</strong>, 山东大学.</li>
+  <li><em>2026.10</em> 中国科协青年科技人才培育工程博士生专项计划.</li>
+  <li><em>2026.10</em> 国家奖学金.</li>
+  <li><em>2026.06</em> 优秀成果奖 (实践应用类，<strong>全校18人获奖</strong>).</li>
+  <li><em>2025.10</em> CICAS 智能电力场景挑战赛<strong>特等奖</strong>, 中国人工智能学会.</li>
+  <li><em>2024.09</em> 华为优秀技术合作成果奖<strong> (全球每年 Top 10).</strong></li>
+  <li><em>2024.09</em> 华为优秀学生奖<strong> (全球每年 Top 30).</strong></li>
+  <li><em>2023.06</em> 山东大学优秀本科毕业论文<strong> (409名候选人中排名第1).</strong></li>
+  <li><em>2023.06</em> 山东省优秀毕业生.</li>
+  <li><em>2023.06</em> 山东大学优秀毕业生.</li>
 </ul>
 
 <!--# 💻 Project QSGNGT-->
