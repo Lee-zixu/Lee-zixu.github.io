@@ -1964,10 +1964,12 @@ const tagOrder = [
 <ul class="i18n-en">
   <li>Conference PC Member: CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
   <li>Journal Reviewer: IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
+  <li>Book Proposal Reviewer: Springer Nature</li>
 </ul>
 <ul class="i18n-zh">
   <li>会议审稿人：CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
   <li>期刊审稿人：IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
+  <li>图书提案评审：Springer Nature</li>
 </ul>
 
 
