@@ -985,24 +985,6 @@ Hi, I am Zixu Li (李子旭).
       </a>
     </div>
   </div>
-    <div class="opensource-card">
-  <img src="../images/setgrpo-logo.png" alt="SetGRPO" class="logo-setgrpo">
-  <div class="opensource-card-title">SetGRPO</div>
-  <div class="opensource-card-meta">
-    <span class="i18n-en-inline">arXiv 2026 · Grader-Robust RL</span>
-    <span class="i18n-zh-inline">arXiv 2026 · 评分器鲁棒强化学习</span>
-  </div>
-  <div class="opensource-card-links">
-    <a href="https://arxiv.org/abs/2610.36807" target="_blank" title="Open SetGRPO paper">
-      <span class="i18n-en-inline">Paper</span>
-      <span class="i18n-zh-inline">论文</span>
-    </a>
-    <a href="https://github.com/ArcadiaDream/SetGRPO" target="_blank" title="Open SetGRPO code repository">
-      <span class="i18n-en-inline">Code</span>
-      <span class="i18n-zh-inline">代码</span>
-    </a>
-  </div>
-</div>
   <div class="opensource-card">
     <img src="../images/gradco-logo.png" alt="GradCO" class="logo-gradco">
     <div class="opensource-card-title">GradCO</div>
@@ -1232,15 +1214,6 @@ Hi, I am Zixu Li (李子旭).
 </div>
 </div>
 
-<div id='paper-setgrpo' class='paper-box floating-card' data-tags="Arxiv 2026, Preprint, Project Leader, Core Contributor, Reinforcement Learning"><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/SetGRPO.png' alt="SetGRPO" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**SetGRPO: Calibrating Grader-Induced Policy Optimization** [[Paper]](https://arxiv.org/abs/2610.36807) [[Code]](https://github.com/ArcadiaDream/SetGRPO)
-
-[Jiale Huang](https://windlikeo.github.io/HQL.github.io/), [***Zixu Li***](https://lee-zixu.github.io)†, [Zhiwei Chen](https://zivchen-ty.github.io/), [Zhiheng Fu](https://zhihfu.github.io), [Jinhe Bi](https://jinhe-bi.github.io/), [Yupeng Hu](https://faculty.sdu.edu.cn/huyupeng1/zh_CN/index.htm)✉
-
-</div>
-</div>
 
 <div id='paper-gradco' class='paper-box floating-card' data-tags="Arxiv 2026, Preprint, Project Leader, Core Contributor, Multimodal Understanding"><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/GradCO.png' alt="GradCO" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
