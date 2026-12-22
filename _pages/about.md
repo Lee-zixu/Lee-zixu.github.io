@@ -1962,14 +1962,14 @@ const tagOrder = [
 
 <h1 id="services"><span class="i18n-en-inline">📃 Services</span><span class="i18n-zh-inline">📃 学术服务</span></h1>
 <ul class="i18n-en">
-  <li>Conference PC Member: CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
-  <li>Journal Reviewer: IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
-  <li>Book Proposal Reviewer: Springer Nature</li>
+  <li><strong>Conference PC Member</strong>: CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
+  <li><strong>Journal Reviewer</strong>: IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
+  <li><strong>Book Proposal Reviewer</strong>: Springer Nature</li>
 </ul>
 <ul class="i18n-zh">
-  <li>会议审稿人：CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
-  <li>期刊审稿人：IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
-  <li>图书提案评审：Springer Nature</li>
+  <li><strong>会议审稿人</strong>：CVPR, ECCV, ICLR, NeurIPS, AAAI, ACM MM, SIGIR, WWW, ACL ARR, IJCAI, ICME, ICMR, ICASSP</li>
+  <li><strong>期刊审稿人</strong>：IEEE TIP, IEEE TMM, IEEE TIFS, ACM ToMM, PR, KBS, Journal of Software (软件学报)</li>
+  <li><strong>图书提案评审</strong>：Springer Nature</li>
 </ul>
 
 
